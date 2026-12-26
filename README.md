@@ -148,7 +148,7 @@ Suggested wire colors: black for GND, grey for 0V, red for 5V and blue for data.
 
 When consulting https://en.wikipedia.org/wiki/American_wire_gauge you should:
 
-- use AWG18 (0.75mm<sup>2</sup>) or thicker wiring to connect the 5V dc from the power supply using a red and grey wire to the 5V of the power supply
+- use AWG18 (0.75mm<sup>2</sup>) or thicker wiring to connect the 5V DC output of the power supply to J1, with a red wire for 5V and a grey wire for 0V
 - use AWG20 (0.5mm<sup>2</sup>) or thicker wiring to connect 5V power to the LED strip or matrix.
 
 You may use any wire thickness (challenge accepted) to connect data1 (and data2) to the LED strip. Or use the same AWG20.
@@ -168,7 +168,7 @@ Also make sure the power supply can handle short circuits by switching off or go
 | POWER_ON | IO4       | LED power relay                     |
 | SDA      | IO21      | I2C data                            |
 | SCL      | IO22      | I2C clock                           |
-| CS0      | IO4       | SPI chip select 0                   |
+| CS0      | IO5       | SPI chip select 0                   |
 | CLK      | IO18      | SPI clock                           |
 | MISO     | IO19      | SPI data in                         |
 | MOSI     | IO23      | SPI data out                        |
